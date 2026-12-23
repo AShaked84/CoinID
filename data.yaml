@@ -1,0 +1,8 @@
+train: C:\Users\USER\ml projects\coinid\train.txt
+val: C:\Users\USER\ml projects\coinid\val.txt
+test: C:\Users\USER\ml projects\coinid\test.txt
+names:
+  0: class_0
+  1: class_1
+  2: class_2
+  3: class_3
